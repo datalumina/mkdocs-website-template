@@ -64,7 +64,7 @@ https://docs.docker.com/get-started/get-docker/
 
 2. **Clone this repository**
    ```bash
-   git clone https://github.com/data-freelancer-mastermind/mkdocs-website-template.git
+   git clone https://github.com/datalumina/mkdocs-website-template.git
    cd mkdocs-website-template
    ```
 
